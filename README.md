@@ -1,5 +1,7 @@
 # BulkTranscripts: YouTube transcript MCP server for Claude, ChatGPT and Cursor
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-pratie-bulktranscripts-mcp-e4836226/badge.svg)](https://www.tensorblock.co/mcp/servers/github-pratie-bulktranscripts-mcp-e4836226)
+
 YouTube transcripts for AI agents — one video, a whole channel, or a playlist —
 plus YouTube search and free new-upload tracking, through one hosted
 [MCP](https://modelcontextprotocol.io) server. No local process, no `yt-dlp`
